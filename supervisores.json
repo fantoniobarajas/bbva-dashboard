@@ -1,0 +1,22 @@
+[
+    {
+        "nombre":"Marco Antonio García Flores",
+        "empresa":"BBVA",
+        "dz":"Aguascalientes / Zacatecas",
+        "cumplimiento":97
+    },
+
+    {
+        "nombre":"Jorge Alejandro Sánchez Juárez",
+        "empresa":"BBVA",
+        "dz":"Qro Oriente / Poniente",
+        "cumplimiento":94
+    },
+
+    {
+        "nombre":"Joaquín Varela Sánchez",
+        "empresa":"BBVA",
+        "dz":"León Norte / Sur",
+        "cumplimiento":91
+    }
+]
